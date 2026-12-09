@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="07-&#231;&#187;&#191;&#232;&#137;&#178; / 400&#195;&#151;400">
+<g id="&#229;&#174;&#140;&#230;&#149;&#180;&#229;&#164;&#150;&#232;&#189;&#174;&#229;&#187;&#147;&#229;&#186;&#149;&#232;&#137;&#178;">
+<use xlink:href="#stroke0_0_228" fill="#4A080C"/>
+<mask id="stroke1_0_228" maskUnits="userSpaceOnUse" x="24.0024" y="37.4997" width="92" height="65" fill="black">
+<rect fill="white" x="24.0024" y="37.4997" width="92" height="65"/>
+<use xlink:href="#stroke0_0_228"/>
+</mask>
+<path d="M32.0024 62.8161L45.8404 47.617L77.3728 45.4997L96.7308 52.9102L107.998 80.5105L93.1768 94.4997L54.9145 91.5506L32.7586 75.2929L32.0024 62.8161Z" stroke-width="15" stroke-linejoin="round" stroke="#F7F5F0" mask="url(#stroke1_0_228)"/>
+</g>
+<path id="Vector" d="M77.524 45.5754L96.7308 52.9102L107.998 80.5105L93.328 94.4241L77.524 45.5754Z" fill="#F7B37B"/>
+<path id="Vector_2" d="M32.0024 62.8162L45.6892 47.6927L54.7632 91.4752L32.7586 75.2931L32.0024 62.8162Z" fill="#933F23"/>
+</g>
+<defs>
+<path id="stroke0_0_228" d="M32.0024 62.8161L45.8404 47.617L77.3728 45.4997L96.7308 52.9102L107.998 80.5105L93.1768 94.4997L54.9145 91.5506L32.7586 75.2929L32.0024 62.8161Z"/>
+</defs>
+</svg>
