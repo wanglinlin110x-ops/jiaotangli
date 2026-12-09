@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1364" height="644" viewBox="0 0 1364 644" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 87">
+<g id="Union">
+<use xlink:href="#stroke0_0_4" fill="#F4F1F0"/>
+<mask id="stroke1_0_4" maskUnits="userSpaceOnUse" x="0" y="0" width="1364" height="644" fill="black">
+<rect fill="white" width="1364" height="644"/>
+<use xlink:href="#stroke0_0_4"/>
+</mask>
+<path d="M666 12C674.837 12 682 19.1634 682 28C682 19.1634 689.163 12 698 12H1312C1334.09 12 1352 29.9086 1352 52V592C1352 614.091 1334.09 632 1312 632H698C689.163 632 682 624.837 682 616C682 624.837 674.837 632 666 632H52C29.9086 632 12 614.091 12 592V52C12 29.9086 29.9086 12 52 12H666Z" stroke-width="16" stroke="url(#paint0_linear_0_4)" stroke-opacity="0.4" mask="url(#stroke1_0_4)"/>
+</g>
+<path id="Rectangle 23" d="M682 28C682 19.1634 689.163 12 698 12H1312C1334.09 12 1352 29.9086 1352 52V592C1352 614.091 1334.09 632 1312 632H698C689.163 632 682 624.837 682 616V28Z" fill="white"/>
+<path id="Rectangle 24" d="M682 28C682 19.1634 674.837 12 666 12H52C29.9086 12 12 29.9086 12 52V592C12 614.091 29.9086 632 52 632H666C674.837 632 682 624.837 682 616V28Z" fill="#F4F1F0"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_4" x1="1352" y1="322" x2="12" y2="322" gradientUnits="userSpaceOnUse">
+<stop stop-color="#986849"/>
+<stop offset="1" stop-color="#D2A88D"/>
+</linearGradient>
+<path id="stroke0_0_4" d="M666 12C674.837 12 682 19.1634 682 28C682 19.1634 689.163 12 698 12H1312C1334.09 12 1352 29.9086 1352 52V592C1352 614.091 1334.09 632 1312 632H698C689.163 632 682 624.837 682 616C682 624.837 674.837 632 666 632H52C29.9086 632 12 614.091 12 592V52C12 29.9086 29.9086 12 52 12H666Z"/>
+</defs>
+</svg>
